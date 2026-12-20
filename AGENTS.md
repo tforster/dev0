@@ -1,10 +1,10 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working in this repository.
+This file provides guidance to coding agents working in this repository.
 
 ## What this is
 
-`dev0` is the Dev0 philosophy and nothing else: `README.md` explains it completely, `prompt.md` lets anyone's agent apply it, and `examples/` holds case studies. There is no code, no tooling and no dependency. The implementation -- skills, rules, hooks, agents and installer for Claude Code -- lives in [Agents0](https://github.com/tforster/agents0), which builds on Dev0. Dev0 never depends on Agents0: nothing here may require it, link into its internals or assume its tooling.
+`dev0` is the Dev0 philosophy and nothing else: `README.md` explains it completely, `prompt.md` lets anyone's agent apply it, `examples/` holds case studies, `bounded-workspaces.md` is an essay on applying Dev0 to the layout of a repository, and `glossary.md` defines the words it uses. There is no code, no tooling and no dependency. The implementation -- skills, rules, hooks, agents and installer for Claude Code -- lives in [Agents0](https://github.com/tforster/agents0), which builds on Dev0. Dev0 never depends on Agents0: nothing here may require it, link into its internals or assume its tooling.
 
 ## Rules for changes
 
