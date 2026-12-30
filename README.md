@@ -30,4 +30,5 @@ Dev0 applies to any stack, though my examples lean towards the web because that 
 Agents0 is my opinionated companion toolkit—skills, rules, hooks, and agents for Claude Code that enforce Dev0. You don't strictly need it. The real test of Dev0 is whether your own AI agent can apply it from a single prompt, without adopting my tooling.
 
 - **For humans**: Examples — case studies of the six tests in practice.
+- **For architects**: [Bounded Workspaces](./bounded-workspaces.md) — an essay on laying out a repository around the business, with a [glossary](./glossary.md) of its terms.
 - **For agents**: prompt.md — paste it into your agent to add Dev0 to your CLAUDE.md or AGENTS.md.
