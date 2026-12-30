@@ -7,7 +7,7 @@ Dev0's structural vocabulary: the words for how a system is shaped, true of any 
 | Term | Meaning | Not |
 | --- | --- | --- |
 | Domain | The business the software serves: its sphere of knowledge and activity. | The software. Not a folder. |
-| Subdomain | One part of the domain, classified core, supporting or generic. Many-to-many with contexts. | A bounded context. Not a folder. |
+| Subdomain | One part of the domain, classified core, supporting or generic. Holds one or more contexts, ideally one. Each context belongs to exactly one. | A bounded context. Not a folder. |
 | Core | A subdomain that differentiates the business. Build it, with the most care. | Merely important. |
 | Supporting | A subdomain the business needs but that does not differentiate it. Build it simply. | Core work done cheaply. |
 | Generic | A subdomain every business has (identity, payments, email). Use the platform or buy it. | Something to build. |

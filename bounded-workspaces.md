@@ -130,7 +130,13 @@ I should be plain about what I am claiming. This follows from how these tools lo
 
 ### 5.1. One workspace per bounded context
 
-Never one per subdomain, never one per aggregate, and never one per function. A **subdomain** is part of the problem, a **bounded context** is part of the solution, and the two don't line up neatly. Harbourmaster still serves both ticketing and crewing, so a tree of subdomains would have no right place for it. Subdomains are recorded as data, and only contexts get folders.
+Never one per aggregate, and never one per function.
+
+A **subdomain** is part of the problem, and a **bounded context** is part of the solution. Each context should belong to exactly one subdomain. Vaughn Vernon treats a one-to-one match between the two as the ideal ([_Domain-Driven Design Distilled_](https://www.oreilly.com/library/view/domain-driven-design-distilled/9780134434964/ch03.html), chapter 3, pages 49–50). A subdomain can still hold several contexts, when its words mean different things in different parts of it.
+
+The reverse is a warning. A context that spans several subdomains is usually a legacy system that ignored the boundaries, as Harbourmaster does by serving both ticketing and crewing. If it isn't, the boundaries need another look.
+
+Subdomains don't get folders. They are redrawn more often than code should move, and where a subdomain holds a single context, its folder would add a level and nothing else. Each context records its subdomain as data instead, and the root `architecture.md` lists the subdomains and says which are core, supporting or generic.
 
 The context is also the default unit of deployment. It may produce several artefacts, but they are built and released together. Vaughn Vernon [recommends the same starting point](https://www.infoq.com/news/2016/07/microservices-ddd-vernon) for services: one service, one bounded context, one deployable unit.
 
@@ -165,9 +171,7 @@ So the architecture needs a fixed place, right beside the work it governs. Two f
 kind: context
 name: Bookings
 purpose: What a passenger has bought, and what they may change.
-subdomains:
-  - name: ticketing
-    classification: core
+subdomain: ticketing
 upstream: [harbourmaster, identity, sailings]
 downstream: [boarding]
 ---
